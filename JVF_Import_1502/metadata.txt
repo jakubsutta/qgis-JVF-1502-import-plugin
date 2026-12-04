@@ -1,0 +1,17 @@
+[general]
+name=JVF Import 1.5.0.2
+qgisMinimumVersion=3.0
+description=Import souborů JVF DTM (1.5.0.2 i 1.4.3) se symbologií podle Katalogu kartografických symbolů DTM ČR 1.5.0.1
+about=Načte soubory JVF DTM do vrstev (dočasné nebo GeoPackage), každý objektový typ jako samostatná vrstva ve skupině. Styly podle katalogu ČÚZK v měřítku 1:500; SVG symboly se při prvním použití stáhnou automaticky z webu ČÚZK.
+version=1.0.1
+author=Kubo
+email=
+homepage=https://github.com/jakubsutta/qgis-JVF-1502-import-plugin
+repository=https://github.com/jakubsutta/qgis-JVF-1502-import-plugin
+tracker=https://github.com/jakubsutta/qgis-JVF-1502-import-plugin/issues
+tags=JVF,DTM,ČÚZK,import,S-JTSK
+changelog=1.0.1 - automatické stažení SVG symbolů z balíčku ČÚZK (Značkový klíč)
+    1.0.0 - první verze
+category=Vector
+experimental=False
+deprecated=False
